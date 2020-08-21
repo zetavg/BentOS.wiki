@@ -1,4 +1,4 @@
-1. `sudo apt-get install postgresql-12 postgresql-client-12`
+1. Please check its [website](https://www.postgresql.org/download/linux/ubuntu/) `sudo apt-get install postgresql-12 postgresql-client-12`
 2. Check the port number in `/etc/postgresql/12/main/postgresql.conf`, if it's `port = 5433`, you may change it to `port = 5432` if you like.
 3. Edit `/etc/postgresql/12/main/pg_hba.conf`, set the auth mode to `trust` instead of the default `md5`.
 4. Run `sudo service postgresql restart`.
