@@ -22,7 +22,7 @@ asdf global nodejs 10.15.0
 ```
 
 
-## Install pg
+## Install pg gem
 
 ```sh
 sudo apt install libpq-dev
@@ -35,4 +35,12 @@ gem install pg -v '1.2.3'
 ```sh
 npm install -g yarn
 yarn install --check-files
+```
+
+## Install PostgreSQL 12
+
+### Option 1: With Docker
+
+```sh
+docker run --name postgres-12 -e POSTGRES_HOST_AUTH_METHOD=trust -p 5432:5432 -d postgres:12
 ```
