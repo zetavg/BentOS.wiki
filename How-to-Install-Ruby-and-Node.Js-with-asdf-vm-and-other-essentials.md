@@ -10,6 +10,11 @@ asdf install ruby 2.7.0
 asdf global ruby 2.7.0
 ```
 
+### Other packages
+```sh
+gem install rake && bundle install
+```
+
 
 ## Install Node.Js
 
